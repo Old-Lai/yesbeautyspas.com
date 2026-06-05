@@ -52,5 +52,41 @@ export const services = {
         }
       },
     },
+    headspa: {
+      all: async () => {
+        try {
+          const rawData = await fetch(`${API_URL}/head-spa`);
+          // const data = JSON.stringify
+          let data = await rawData.json();
+          return data;
+        } catch (error) {
+          console.log(error);
+        }
+      },
+    },
+    massage: {
+      all: async () => {
+        try {
+          const rawData = await fetch(`${API_URL}/massage`);
+          // const data = JSON.stringify
+          let data = await rawData.json();
+          return data;
+        } catch (error) {
+          console.log(error);
+        }
+      },
+    },
+    lashes: {
+      all: async () => {
+        try {
+          const rawData = await fetch(`${API_URL}/lash-brows`);
+          // const data = JSON.stringify
+          let data = await rawData.json();
+          return data;
+        } catch (error) {
+          console.log(error);
+        }
+      },
+    },
   },
 };

@@ -1,5 +1,4 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import "./App.css";
 import { Root, Home, Facial, Headspa, Lahes, Message, NotFound } from "./pages";
 
 const router = createBrowserRouter([
@@ -25,7 +24,7 @@ const router = createBrowserRouter([
         element: <Lahes />,
       },
       {
-        path: "/Message",
+        path: "/massage",
         element: <Message />,
       },
     ],
