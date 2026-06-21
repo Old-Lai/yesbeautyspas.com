@@ -2,14 +2,58 @@
 
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* ─── Yes Beauty Spas — Design Tokens ───────────────────────────────────────
+ *
+ *  spa-cream        #FAF7F4   warm off-white  → page background
+ *  spa-surface      #FFFFFF   pure white      → cards, panels
+ *  spa-surface-alt  #F5F0EB   warm ivory      → subtle alternate sections
+ *
+ *  spa-sage         #7BA99A   calming green   → primary brand accent, CTAs
+ *  spa-sage-dark    #5A8278   deeper green    → hover / active states
+ *  spa-sage-light   #EDF5F2   pale green      → tag backgrounds, tints
+ *
+ *  spa-blush        #C4847A   dusty rose      → beauty accent, badges
+ *  spa-blush-light  #FAF0EE   pale rose       → subcategory tints
+ *
+ *  spa-gold         #B8966B   muted gold      → luxury highlights
+ *
+ *  spa-charcoal     #2C2420   warm near-black → headings
+ *  spa-body         #6B5D56   warm brown-gray → body copy
+ *  spa-muted        #9C8B83   warm gray       → secondary / muted text
+ *
+ *  spa-border       #E8DDD6   warm taupe      → standard borders
+ *  spa-border-light #F2EAE5   pale taupe      → subtle dividers
+ * ─────────────────────────────────────────────────────────────────────────── */
+@theme {
+  --color-spa-cream: #faf7f4;
+  --color-spa-surface: #ffffff;
+  --color-spa-surface-alt: #f5f0eb;
+
+  --color-spa-sage: #7ba99a;
+  --color-spa-sage-dark: #5a8278;
+  --color-spa-sage-light: #edf5f2;
+
+  --color-spa-blush: #c4847a;
+  --color-spa-blush-light: #faf0ee;
+
+  --color-spa-gold: #b8966b;
+
+  --color-spa-charcoal: #2c2420;
+  --color-spa-body: #6b5d56;
+  --color-spa-muted: #9c8b83;
+
+  --color-spa-border: #e8ddd6;
+  --color-spa-border-light: #f2eae5;
+}
+
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
   color-scheme: light;
-  color: #0f172a;
-  background-color: #f8fafc;
+  color: #2c2420;
+  background-color: #faf7f4;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -19,26 +63,18 @@
 
 a {
   font-weight: 500;
-  color: #646cff;
+  color: #7ba99a;
   text-decoration: inherit;
 }
 a:hover {
-  color: #535bf2;
+  color: #5a8278;
 }
 
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  background-color: #f8fafc;
-}
-
-html.dark {
-  color-scheme: dark;
-}
-
-html.dark body {
-  background-color: #050816;
+  background-color: #faf7f4;
 }
 
 #root {
@@ -48,34 +84,4 @@ html.dark body {
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
-}
-
-.light {
-  --foreground: #0f172a;
-  --background: #f8fafc;
-  --primary: #646cff;
-  --primary-hover: #535bf2;
-  --secondary: #f9f9f9;
-  --secondary-hover: #e5e5e5;
-  --border: #e5e5e5;
-  --border-hover: #d4d4d4;
-  --text: #0f172a;
-  --text-hover: #0a1429;
-  --text-secondary: #64748b;
-  --text-secondary-hover: #475569;
-}
-
-.dark {
-  --foreground: #f8fafc;
-  --background: #050816;
-  --primary: #646cff;
-  --primary-hover: #535bf2;
-  --secondary: #1e293b;
-  --secondary-hover: #334155;
-  --border: #334155;
-  --border-hover: #475569;
-  --text: #f8fafc;
-  --text-hover: #e5e5e5;
-  --text-secondary: #94a3b8;
-  --text-secondary-hover: #cbd5e1;
 }
