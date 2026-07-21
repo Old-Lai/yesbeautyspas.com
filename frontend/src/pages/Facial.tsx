@@ -22,7 +22,7 @@ export default function Facial() {
   let content: ReactElement;
   if (isLoading) {
     content = (
-      <div className="rounded-4xl border border-spa-border bg-spa-surface p-8 text-spa-body shadow-lg shadow-spa-charcoal/5">
+      <div className="border-spa-border bg-spa-surface text-spa-body shadow-spa-charcoal/5 rounded-4xl border p-8 shadow-lg">
         Loading facial treatments...
       </div>
     );
@@ -36,7 +36,7 @@ export default function Facial() {
     );
   } else {
     content = (
-      <div className="rounded-4xl border border-spa-border bg-spa-surface p-8 text-spa-body shadow-lg shadow-spa-charcoal/5">
+      <div className="border-spa-border bg-spa-surface text-spa-body shadow-spa-charcoal/5 rounded-4xl border p-8 shadow-lg">
         No facial treatments are available at the moment. Please check back
         soon.
       </div>
@@ -45,15 +45,15 @@ export default function Facial() {
 
   return (
     <section className="space-y-8">
-      <header className="overflow-hidden rounded-4xl border border-spa-border bg-gradient-to-br from-spa-sage-light via-spa-cream to-spa-surface p-10 shadow-lg shadow-spa-charcoal/5">
-        <p className="flex items-center gap-3 text-xs tracking-[0.4em] text-spa-sage uppercase">
-          <span className="block h-px w-6 bg-spa-sage" />
+      <header className="border-spa-border from-spa-sage-light via-spa-cream to-spa-surface shadow-spa-charcoal/5 overflow-hidden rounded-4xl border bg-linear-to-br p-10 shadow-lg">
+        <p className="text-spa-sage flex items-center gap-3 text-xs tracking-[0.4em] uppercase">
+          <span className="bg-spa-sage block h-px w-6" />
           <span>Facial treatments</span>
         </p>
-        <h1 className="mt-4 text-4xl font-semibold text-spa-charcoal">
+        <h1 className="text-spa-charcoal mt-4 text-4xl font-semibold">
           Glow-forward facial therapies
         </h1>
-        <p className="mt-4 max-w-2xl text-sm leading-7 text-spa-body sm:text-base">
+        <p className="text-spa-body mt-4 max-w-2xl text-sm leading-7 sm:text-base">
           Choose from signature, luxury and advanced facial rituals designed to
           hydrate, brighten, and reset your skin.
         </p>

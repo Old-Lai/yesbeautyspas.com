@@ -5,21 +5,20 @@ export default function Home() {
   return (
     <div className="space-y-16">
       {/* Hero */}
-      <section className="relative overflow-hidden rounded-4xl shadow-2xl shadow-spa-charcoal/15">
+      <section className="shadow-spa-charcoal/15 relative overflow-hidden rounded-4xl shadow-2xl">
         <img
           className="h-[88vh] w-full object-cover object-center"
           src={generic_img_h.banner_2.src}
           alt={generic_img_h.banner_2.alt}
         />
         {/* gradient: transparent at top, dense at bottom for editorial text */}
-        <div className="absolute inset-0 bg-gradient-to-t from-spa-charcoal/85 via-spa-charcoal/30 to-transparent" />
+        <div className="from-spa-charcoal/85 via-spa-charcoal/30 absolute inset-0 bg-linear-to-t to-transparent" />
 
         <div className="absolute inset-x-0 bottom-0 px-8 pb-12 sm:px-14 sm:pb-16 lg:max-w-3xl">
-          <p className="flex items-center gap-3 text-xs tracking-[0.4em] text-spa-gold uppercase">
-            <span className="block h-px w-8 bg-spa-gold" />
+          <p className="text-spa-gold flex items-center gap-3 text-xs tracking-[0.4em] uppercase">
             Restore. Glow. Relax.
           </p>
-          <h1 className="mt-4 text-4xl font-semibold leading-snug text-white sm:text-5xl lg:text-6xl">
+          <h1 className="mt-4 text-4xl leading-snug font-semibold text-white sm:text-5xl lg:text-6xl">
             A luxury spa experience for skin, lashes, and wellness.
           </h1>
           <p className="mt-5 max-w-xl text-sm leading-7 text-white/70 sm:text-base">
@@ -27,7 +26,7 @@ export default function Home() {
             relaxation, and radiant self-care.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <button className="rounded-full bg-spa-sage px-8 py-3.5 text-sm font-semibold text-white shadow-lg shadow-spa-sage/30 transition hover:bg-spa-sage-dark hover:shadow-spa-sage/40">
+            <button className="bg-spa-sage shadow-spa-sage/30 hover:bg-spa-sage-dark hover:shadow-spa-sage/40 rounded-full px-8 py-3.5 text-sm font-semibold text-white shadow-lg transition">
               Book a Treatment
             </button>
             <button className="rounded-full border border-white/25 bg-white/10 px-8 py-3.5 text-sm text-white backdrop-blur-sm transition hover:bg-white/20">
@@ -39,64 +38,64 @@ export default function Home() {
 
       {/* Section divider */}
       <div className="flex items-center gap-5">
-        <span className="h-px flex-1 bg-spa-border" />
-        <p className="text-xs tracking-[0.4em] text-spa-muted uppercase">
+        <span className="bg-spa-border h-px flex-1" />
+        <p className="text-spa-muted text-xs tracking-[0.4em] uppercase">
           Our Offerings
         </p>
-        <span className="h-px flex-1 bg-spa-border" />
+        <span className="bg-spa-border h-px flex-1" />
       </div>
 
       {/* Feature cards */}
       <section className="-mt-6 grid gap-6 lg:grid-cols-3">
-        <div className="group flex flex-col gap-5 rounded-4xl border border-t-2 border-spa-border border-t-spa-sage bg-spa-surface p-8 shadow-lg shadow-spa-charcoal/5 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-spa-charcoal/8">
-          <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-spa-sage-light text-spa-sage">
+        <div className="group border-spa-border border-t-spa-sage bg-spa-surface shadow-spa-charcoal/5 hover:shadow-spa-charcoal/8 flex flex-col gap-5 rounded-4xl border border-t-2 p-8 shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+          <div className="bg-spa-sage-light text-spa-sage inline-flex h-11 w-11 items-center justify-center rounded-2xl">
             <SparklesIcon className="h-5 w-5" />
           </div>
           <div>
-            <p className="text-xs tracking-[0.35em] text-spa-sage uppercase">
+            <p className="text-spa-sage text-xs tracking-[0.35em] uppercase">
               Spa Rituals
             </p>
-            <h2 className="mt-2 text-xl font-semibold text-spa-charcoal">
+            <h2 className="text-spa-charcoal mt-2 text-xl font-semibold">
               Customized facial journeys
             </h2>
           </div>
-          <p className="text-sm leading-7 text-spa-body">
+          <p className="text-spa-body text-sm leading-7">
             From signature glow treatments to deep hydration, every facial is
             crafted for your skin type.
           </p>
         </div>
 
-        <div className="group flex flex-col gap-5 rounded-4xl border border-t-2 border-spa-border border-t-spa-gold bg-spa-surface p-8 shadow-lg shadow-spa-charcoal/5 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-spa-charcoal/8">
-          <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#F7EFE4] text-spa-gold">
+        <div className="group border-spa-border border-t-spa-gold bg-spa-surface shadow-spa-charcoal/5 hover:shadow-spa-charcoal/8 flex flex-col gap-5 rounded-4xl border border-t-2 p-8 shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+          <div className="text-spa-gold inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-[#F7EFE4]">
             <HeartIcon className="h-5 w-5" />
           </div>
           <div>
-            <p className="text-xs tracking-[0.35em] text-spa-gold uppercase">
+            <p className="text-spa-gold text-xs tracking-[0.35em] uppercase">
               Wellness
             </p>
-            <h2 className="mt-2 text-xl font-semibold text-spa-charcoal">
+            <h2 className="text-spa-charcoal mt-2 text-xl font-semibold">
               Calm spaces, expert care
             </h2>
           </div>
-          <p className="text-sm leading-7 text-spa-body">
+          <p className="text-spa-body text-sm leading-7">
             Relax in a tranquil atmosphere with therapies that refresh the mind
             and restore the body.
           </p>
         </div>
 
-        <div className="group flex flex-col gap-5 rounded-4xl border border-t-2 border-spa-border border-t-spa-blush bg-spa-surface p-8 shadow-lg shadow-spa-charcoal/5 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-spa-charcoal/8">
-          <div className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-spa-blush-light text-spa-blush">
+        <div className="group border-spa-border border-t-spa-blush bg-spa-surface shadow-spa-charcoal/5 hover:shadow-spa-charcoal/8 flex flex-col gap-5 rounded-4xl border border-t-2 p-8 shadow-lg transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+          <div className="bg-spa-blush-light text-spa-blush inline-flex h-11 w-11 items-center justify-center rounded-2xl">
             <StarIcon className="h-5 w-5" />
           </div>
           <div>
-            <p className="text-xs tracking-[0.35em] text-spa-blush uppercase">
+            <p className="text-spa-blush text-xs tracking-[0.35em] uppercase">
               Beauty
             </p>
-            <h2 className="mt-2 text-xl font-semibold text-spa-charcoal">
+            <h2 className="text-spa-charcoal mt-2 text-xl font-semibold">
               Lashes, brows, and head spa
             </h2>
           </div>
-          <p className="text-sm leading-7 text-spa-body">
+          <p className="text-spa-body text-sm leading-7">
             Enhance your natural beauty with bespoke lash and brow treatments
             plus soothing head spa rituals.
           </p>

@@ -22,7 +22,7 @@ export default function Massage() {
   let content: ReactElement;
   if (isLoading) {
     content = (
-      <div className="rounded-4xl border border-spa-border bg-spa-surface p-8 text-spa-body shadow-lg shadow-spa-charcoal/5">
+      <div className="border-spa-border bg-spa-surface text-spa-body shadow-spa-charcoal/5 rounded-4xl border p-8 shadow-lg">
         Loading massage services...
       </div>
     );
@@ -36,7 +36,7 @@ export default function Massage() {
     );
   } else {
     content = (
-      <div className="rounded-4xl border border-spa-border bg-spa-surface p-8 text-spa-body shadow-lg shadow-spa-charcoal/5">
+      <div className="border-spa-border bg-spa-surface text-spa-body shadow-spa-charcoal/5 rounded-4xl border p-8 shadow-lg">
         No massage services are available now. Please check back later.
       </div>
     );
@@ -44,15 +44,15 @@ export default function Massage() {
 
   return (
     <section className="space-y-8">
-      <header className="overflow-hidden rounded-4xl border border-spa-border bg-gradient-to-br from-[#F7EFE4] via-spa-cream to-spa-surface p-10 shadow-lg shadow-spa-charcoal/5">
-        <p className="flex items-center gap-3 text-xs tracking-[0.4em] text-spa-gold uppercase">
-          <span className="block h-px w-6 bg-spa-gold" />
+      <header className="border-spa-border via-spa-cream to-spa-surface shadow-spa-charcoal/5 overflow-hidden rounded-4xl border bg-linear-to-br from-[#F7EFE4] p-10 shadow-lg">
+        <p className="text-spa-gold flex items-center gap-3 text-xs tracking-[0.4em] uppercase">
+          <span className="bg-spa-gold block h-px w-6" />
           <span>Massage therapy</span>
         </p>
-        <h1 className="mt-4 text-4xl font-semibold text-spa-charcoal">
+        <h1 className="text-spa-charcoal mt-4 text-4xl font-semibold">
           Massage rituals for balance
         </h1>
-        <p className="mt-4 max-w-2xl text-sm leading-7 text-spa-body sm:text-base">
+        <p className="text-spa-body mt-4 max-w-2xl text-sm leading-7 sm:text-base">
           Release tension and restore energy with personalized massage therapies
           tailored to your wellness needs.
         </p>
