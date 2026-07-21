@@ -1,5 +1,5 @@
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
-import { Root, Home, Facial, Headspa, Lahes, Message, NotFound } from "./pages";
+import { Root, Home, Services, Facial, Headspa, Lahes, Message, NotFound } from "./pages";
 
 const router = createBrowserRouter([
   {
@@ -10,6 +10,10 @@ const router = createBrowserRouter([
       {
         path: "/",
         element: <Home />,
+      },
+      {
+        path: "/services",
+        element: <Services />,
       },
       {
         path: "/facial",
